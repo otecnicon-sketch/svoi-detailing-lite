@@ -127,7 +127,7 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
 @media (max-width: 860px) {
   .s-hero { grid-template-columns: 1fr; }
   .s-hero__img { order: -1; }
-  .s-hero__img img { aspect-ratio: 16 / 10; object-position: 50% 4%; }
+  .s-hero__img img { aspect-ratio: 16 / 10; object-position: 50% 40%; }
   .s-facts { grid-template-columns: 1fr; padding: 8px 0; }
   .s-facts li, .s-facts li:first-child { padding: 10px 0; }
   .s-facts li + li { border-left: 0; border-top: 1px solid var(--hair); }
